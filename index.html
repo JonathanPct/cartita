@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Correspondencia especial</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="escena">
+    <div class="gatito-wrapper" id="gatito" onclick="abrirCarta()">
+      <svg viewBox="0 0 230 220" width="230" height="220" xmlns="http://www.w3.org/2000/svg">
+        <path class="cola" d="M 65 155 C 25 150, 20 110, 42 102 C 52 98, 56 112, 46 118 C 36 124, 42 142, 68 145 Z" fill="#fb923c" stroke="#7c2d12" stroke-width="3" stroke-linejoin="round"/>
+
+        <path d="M 116 115 C 128 112, 138 113, 146 117 L 143 125 C 134 123, 125 123, 116 126 Z" fill="#ea580c" stroke="#7c2d12" stroke-width="2.5" stroke-linejoin="round"/>
+
+        <rect x="68" y="178" width="18" height="24" rx="9" fill="#fff7ed" stroke="#7c2d12" stroke-width="3"/>
+        <line x1="74" y1="196" x2="74" y2="202" stroke="#7c2d12" stroke-width="2" stroke-linecap="round"/>
+        <line x1="80" y1="196" x2="80" y2="202" stroke="#7c2d12" stroke-width="2" stroke-linecap="round"/>
+
+        <rect x="104" y="178" width="18" height="24" rx="9" fill="#fff7ed" stroke="#7c2d12" stroke-width="3"/>
+        <line x1="110" y1="196" x2="110" y2="202" stroke="#7c2d12" stroke-width="2" stroke-linecap="round"/>
+        <line x1="116" y1="196" x2="116" y2="202" stroke="#7c2d12" stroke-width="2" stroke-linecap="round"/>
+
+        <path d="M 62 140 C 60 110, 128 110, 126 140 C 128 175, 122 188, 94 188 C 66 188, 60 175, 62 140 Z" fill="#fb923c" stroke="#7c2d12" stroke-width="3"/>
+        <ellipse cx="104" cy="148" rx="18" ry="24" fill="#fff7ed"/>
+
+        <path d="M 114 114 Q 96 132 78 148" fill="none" stroke="#92400e" stroke-width="5" stroke-linecap="round"/>
+        <rect x="60" y="146" width="28" height="22" rx="5" fill="#b45309" stroke="#7c2d12" stroke-width="2.5" transform="rotate(-12 74 157)"/>
+        <path d="M 61 151 L 75 159 L 87 146" fill="none" stroke="#7c2d12" stroke-width="2" stroke-linejoin="round"/>
+
+        <ellipse cx="96" cy="86" rx="42" ry="35" fill="#fb923c" stroke="#7c2d12" stroke-width="3"/>
+
+        <path d="M 60 66 L 54 36 L 82 54 Z" fill="#fb923c" stroke="#7c2d12" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M 63 61 L 59 44 L 76 55 Z" fill="#fbcfe8"/>
+
+        <path d="M 132 66 L 138 36 L 110 54 Z" fill="#fb923c" stroke="#7c2d12" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M 129 61 L 133 44 L 116 55 Z" fill="#fbcfe8"/>
+
+        <path d="M 76 52 C 76 36, 114 36, 114 52 Z" fill="#2563eb" stroke="#1e3a8a" stroke-width="2.5"/>
+        <path d="M 96 52 L 130 50 C 133 50, 133 55, 128 56 L 96 56 Z" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="2.5" stroke-linejoin="round"/>
+
+        <ellipse cx="72" cy="95" rx="7" ry="4" fill="#fb7185" opacity="0.55"/>
+        <ellipse cx="122" cy="95" rx="7" ry="4" fill="#fb7185" opacity="0.55"/>
+
+        <g class="ojos-normales">
+          <circle cx="80" cy="84" r="6.5" fill="#1f2937"/>
+          <circle cx="78" cy="81.5" r="2.3" fill="#ffffff"/>
+          <circle cx="82" cy="85.5" r="1.1" fill="#ffffff"/>
+
+          <circle cx="114" cy="84" r="6.5" fill="#1f2937"/>
+          <circle cx="112" cy="81.5" r="2.3" fill="#ffffff"/>
+          <circle cx="116" cy="85.5" r="1.1" fill="#ffffff"/>
+        </g>
+
+        <g class="ojos-felices">
+          <path d="M 73 86 Q 80 77 87 86" fill="none" stroke="#1f2937" stroke-width="3" stroke-linecap="round"/>
+          <path d="M 107 86 Q 114 77 121 86" fill="none" stroke="#1f2937" stroke-width="3" stroke-linecap="round"/>
+        </g>
+
+        <ellipse cx="97" cy="92" rx="4" ry="3" fill="#f43f5e"/>
+        <path d="M 90 97 Q 93.5 102 97 96 Q 100.5 102 104 97" fill="none" stroke="#7c2d12" stroke-width="2.5" stroke-linecap="round"/>
+
+        <line x1="46" y1="86" x2="64" y2="89" stroke="#7c2d12" stroke-width="2" stroke-linecap="round"/>
+        <line x1="46" y1="95" x2="64" y2="94" stroke="#7c2d12" stroke-width="2" stroke-linecap="round"/>
+        <line x1="130" y1="89" x2="148" y2="86" stroke="#7c2d12" stroke-width="2" stroke-linecap="round"/>
+        <line x1="130" y1="94" x2="148" y2="95" stroke="#7c2d12" stroke-width="2" stroke-linecap="round"/>
+
+        <g>
+          <ellipse cx="147" cy="118" rx="7" ry="5.5" fill="#fff7ed" stroke="#7c2d12" stroke-width="2.2"/>
+          <line x1="145" y1="114" x2="146" y2="118" stroke="#7c2d12" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="149" y1="114" x2="150" y2="118" stroke="#7c2d12" stroke-width="1.6" stroke-linecap="round"/>
+
+          <rect x="134" y="118" width="58" height="38" rx="5" fill="#ffffff" stroke="#a8a29e" stroke-width="2.5"/>
+          <path d="M 135 120 L 163 140 L 191 120" fill="#f5f5f4" stroke="#a8a29e" stroke-width="2.5" stroke-linejoin="round"/>
+          <path class="sello-corazon" d="M 163 145 C 163 145, 154 138, 154 133 C 154 130, 157 128, 160 128 C 162 128, 163 130, 163 130 C 163 130, 164 128, 166 128 C 169 128, 172 130, 172 133 C 172 138, 163 145, 163 145 Z" fill="#e11d48"/>
+
+          <path d="M 94 125 C 102 122, 108 134, 132 139 L 130 149 C 104 147, 92 138, 94 125 Z" fill="#fb923c" stroke="#7c2d12" stroke-width="2.5" stroke-linejoin="round"/>
+          
+          <ellipse cx="135" cy="144" rx="8" ry="6.5" fill="#fff7ed" stroke="#7c2d12" stroke-width="2.3"/>
+          <line x1="138" y1="141" x2="142" y2="141" stroke="#7c2d12" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="138" y1="146" x2="142" y2="146" stroke="#7c2d12" stroke-width="1.6" stroke-linecap="round"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <div class="aviso" id="aviso" onclick="abrirCarta()">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="2" y="4" width="20" height="16" rx="2"/>
+      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+    </svg>
+    <span>Entrega rápida: toca el sobre para leer</span>
+  </div>
+
+  <div class="carta-abierta" id="carta">
+    <div class="estampilla">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="#e11d48">
+        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+      </svg>
+    </div>
+    <h3>Hola</h3>
+    <p>Pasaba por aquí para desearte un buen día. La verdad es que se pasa muy buen rato charlando contigo.</p>
+    <div class="firma-linea">Servicio postal felino</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
